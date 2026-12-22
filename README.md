@@ -140,12 +140,6 @@
 <a href="https://rextester.com/l/kotlin_online_compiler"><img src="./assets/colored.png"  width="100%" alt="kotlin_online_compiler"/></a>
 
 
-<!-- activity graph -->
-<p align="center">
-    <img src="./assets/activity-graph.svg" width="95%" alt="GitHub activity graph">
-</p>
-
-
 <p align="center">
 <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=bryton90&theme=gotham&hide_border=true&layout=compact&hide_title=true&langs_count=14&range=all_time" width="44%" alt="bryton90" /></a>
 </p>
