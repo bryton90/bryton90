@@ -16,12 +16,14 @@ Right now I'm:
 
 ## 🛠️ What I build with <img src="https://raw.githubusercontent.com/iampavangandhi/iampavangandhi/master/gifs/coder.gif" width="36px" alt="coding" />
 
-**Languages:** Python, TypeScript, JavaScript, C++, Java, a bit of Swift
-**Frameworks:** Next.js, React, Node.js/Express, Nuxt, Django, Flask, React Native, SwiftUI
-**Data:** PostgreSQL, MySQL, MongoDB, SQLite, MSSQL, Appwrite
-**Cloud & hosting:** AWS (incl. Lambda), Azure, cPanel, Vercel
-**CMS & no-code:** WordPress, Shopify, Bubble.io, Webflow
-**Day to day:** Git, GitHub, VSCode, Webpack
+<table>
+  <tr><td><strong>Languages:</strong></td><td>Python, TypeScript, JavaScript, C++, Java, a bit of Swift</td></tr>
+  <tr><td><strong>Frameworks:</strong></td><td>Next.js, React, Node.js/Express, Nuxt, Django, Flask, React Native, SwiftUI</td></tr>
+  <tr><td><strong>Data:</strong></td><td>PostgreSQL, MySQL, MongoDB, SQLite, MSSQL, Appwrite</td></tr>
+  <tr><td><strong>Cloud &amp; hosting:</strong></td><td>AWS (incl. Lambda), Azure, cPanel, Vercel</td></tr>
+  <tr><td><strong>CMS &amp; no-code:</strong></td><td>WordPress, Shopify, Bubble.io, Webflow</td></tr>
+  <tr><td><strong>Day to day:</strong></td><td>Git, GitHub, VSCode, Webpack</td></tr>
+</table>
 
 ## 🤝 How I like to work
 
