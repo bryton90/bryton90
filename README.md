@@ -2,7 +2,7 @@
   <img src="https://readme-typing-svg.demolab.com/?lines=Full-Stack+Developer%3BAI+Web+App+Builder%3BCurrently+Learning+Quantum&font=Fira%20Code&center=true&width=600&height=50&duration=4000&pause=1500&color=6366f1" alt="Typing animation" />
 </p>
 
-# Jambo! I'm Bryton <img src="https://raw.githubusercontent.com/iampavangandhi/iampavangandhi/master/gifs/Hi.gif" width="28px" alt="waving hello" /> 👋
+# Jambo! I'm Bryton <img src="https://raw.githubusercontent.com/iampavangandhi/iampavangandhi/master/gifs/Hi.gif" width="28px" alt="waving hello" /> 
 
 Full-stack developer who likes building for the web — and lately, teaching
 computers things they shouldn't be able to do yet (quantum computing, watch
