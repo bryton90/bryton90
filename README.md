@@ -1,4 +1,4 @@
-# Jambo! I'm Bryton <img src="https://raw.githubusercontent.com/iampavangandhi/iampavangandhi/master/gifs/Hi.gif" width="28px" alt="waving hello" /> 👋
+# Jambo! I'm Bryton <img src="https://raw.githubusercontent.com/iampavangandhi/iampavangandhi/master/gifs/Hi.gif" width="28px" alt="waving hello" /> 
 
 Full-stack developer who likes building for the web — and lately, teaching
 computers things they shouldn't be able to do yet (quantum computing, watch
