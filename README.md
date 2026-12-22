@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=26&pause=1500&color=6366f1&center=true&vCenter=true&width=600&lines=Hey%2C+I%27m+Bryton!|Full-Stack+Developer|AI+Web+App+Builder|Currently+Learning+Quantum" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com/?lines=Hey%2C+I%27m+Bryton!%3BFull-Stack+Developer%3BAI+Web+App+Builder%3BCurrently+Learning+Quantum&font=Fira%20Code&center=true&width=600&height=50&duration=4000&pause=1500&color=6366f1" alt="Typing animation" />
 </p>
 
 # Jambo! I'm Bryton <img src="https://raw.githubusercontent.com/iampavangandhi/iampavangandhi/master/gifs/Hi.gif" width="28px" alt="waving hello" /> 👋
